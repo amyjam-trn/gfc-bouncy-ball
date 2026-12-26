@@ -1,0 +1,22 @@
+CHANGELOG:
+MyGame.h:
+
+- L7-11: declare sprites and variables
+
+MyGame.cpp:
+
+- L5: define ball sprite
+
+- L24-43: ball bounces off window bounds
+
+- L45+6: gravity + air resistance;
+
+- L48-57: bounce off of blue circles
+
+- L59-67: shrink circles after collision
+
+- L73-77: draw ball + obstacles
+
+- L101-108: set ball + obstacles randomly on game start
+
+- L153: accelerate towards mouse click
