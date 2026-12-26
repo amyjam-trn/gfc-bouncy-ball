@@ -1,10 +1,15 @@
 #pragma once
+#include "SpriteOval.h"
 
 class CMyGame : public CGame
 {
 	// Define sprites and other instance variables here
-	CSprite m_sprite;	// Sample sprite
-
+	CSpriteOval ball;
+	CSpriteList circles;
+	float cosAng, Theta, hitdist;
+	float gravity = 9.81, wall_elast=0.75, floor_elast=0.9, circle_elast=1.05;
+	CVector setdir, acceleration, deltaPos;
+	
 public:
 	CMyGame(void);
 	~CMyGame(void);
